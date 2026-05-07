@@ -1,0 +1,120 @@
+.home-hero {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;
+}
+
+.home-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+/* Top Right Buttons */
+.top-buttons {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  z-index: 10;
+
+  display: flex;
+  gap: 15px;
+}
+
+.top-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+
+  background: white;
+  color: #03151c;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.top-btn:hover {
+  background: #e5e5e5;
+}
+
+.register-btn-top {
+  background: #4ade80;
+}
+
+.register-btn-top:hover {
+  background: #22c55e;
+}
+
+/* Content */
+.home-content {
+  position: relative;
+  z-index: 10;
+}
+
+.home-title {
+  color: white;
+  font-size: 65px;
+  font-weight: bold;
+
+  max-width: 900px;
+}
+
+.home-description {
+  color: #e5e5e5;
+
+  margin-top: 25px;
+
+  font-size: 20px;
+  line-height: 1.8;
+
+  max-width: 750px;
+}
+
+.home-btn {
+  margin-top: 35px;
+
+  padding: 15px 35px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #4ade80;
+  color: black;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.home-btn:hover {
+  background: #22c55e;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .home-title {
+    font-size: 42px;
+  }
+
+  .home-description {
+    font-size: 16px;
+  }
+
+  .top-buttons {
+    right: 20px;
+    top: 20px;
+  }
+
+}

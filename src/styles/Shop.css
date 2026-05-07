@@ -1,0 +1,175 @@
+.shop-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.shop-navbar {
+  background: #03151c;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 40px;
+}
+
+.shop-logo {
+  color: #4ade80;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+/* SEARCH */
+.shop-search {
+  width: 40%;
+
+  padding: 14px 20px;
+
+  border: 2px solid #4ade80;
+  border-radius: 14px;
+
+  background: white;
+
+  outline: none;
+
+  font-size: 16px;
+}
+
+/* MENU */
+.shop-menu {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.shop-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.shop-menu a:hover {
+  color: #4ade80;
+}
+
+/* CATALOG */
+.catalog-select {
+  padding: 10px 15px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: rgba(6, 14, 14, 0.692);
+  color: #f7f8f8;
+
+  font-size: 15px;
+  font-style: ;
+
+  cursor: pointer;
+}
+
+/* SELLER BAR */
+.seller-bar {
+  background: #16a34a;
+  padding: 12px 40px;
+}
+
+.seller-dashboard-btn {
+  background: white;
+  color: #16a34a;
+
+  padding: 12px 25px;
+
+  border: none;
+  border-radius: 12px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.seller-dashboard-btn:hover {
+  background: #dcfce7;
+}
+
+/* BANNER SECTION */
+.shop-banner-container {
+  padding: 40px;
+}
+
+/* BANNER */
+.shop-banner {
+  background: linear-gradient(to right, #114b54, #03151c);
+
+  border-radius: 30px;
+
+  padding: 70px;
+
+  color: white;
+}
+
+.shop-banner-text h1 {
+  font-size: 65px;
+  margin-bottom: 25px;
+}
+
+.shop-banner-text p {
+  font-size: 22px;
+  line-height: 1.8;
+
+  max-width: 700px;
+}
+
+/* BUTTON */
+.shop-banner-btn {
+  margin-top: 35px;
+
+  padding: 16px 35px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #4ade80;
+  color: black;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.shop-banner-btn:hover {
+  background: #22c55e;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+
+  .shop-navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .shop-search {
+    width: 100%;
+  }
+
+  .shop-banner {
+    padding: 40px;
+  }
+
+  .shop-banner-text h1 {
+    font-size: 42px;
+  }
+
+  .shop-banner-text p {
+    font-size: 18px;
+  }
+
+}

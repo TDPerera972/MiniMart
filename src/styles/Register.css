@@ -1,0 +1,114 @@
+.register-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #03151c, #114b54);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 550px;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+.register-title {
+  text-align: center;
+  font-size: 38px;
+  font-weight: bold;
+  color: #03151c;
+  margin-bottom: 10px;
+}
+
+.register-subtitle {
+  text-align: center;
+  color: gray;
+  margin-bottom: 30px;
+}
+
+.register-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.register-input,
+.register-select,
+.register-textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.register-input:focus,
+.register-select:focus,
+.register-textarea:focus {
+  outline: none;
+  border-color: #22c55e;
+}
+
+.seller-box {
+  background: #f3f4f6;
+  padding: 25px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.seller-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #03151c;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 15px;
+  background: #4ade80;
+  border: none;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.register-btn:hover {
+  background: #22c55e;
+}
+
+.login-text {
+  text-align: center;
+  margin-top: 25px;
+  color: gray;
+}
+
+.login-link {
+  color: #16a34a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+
+  .register-card {
+    padding: 25px;
+  }
+
+  .register-title {
+    font-size: 30px;
+  }
+
+}
